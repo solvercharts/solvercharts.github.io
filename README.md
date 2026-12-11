@@ -50,3 +50,9 @@ The pressure input is sea-level barometric pressure. The solver adjusts that
 reference pressure using the entered elevation; it does not infer a pressure
 value from elevation alone.
 
+## Deployment
+
+GitHub Pages is built with Vite by `.github/workflows/deploy-pages.yml`. Set
+the repository's Pages source to **GitHub Actions** in Settings > Pages, then
+push to `main` to build and deploy the site.
+
